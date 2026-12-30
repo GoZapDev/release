@@ -6,6 +6,22 @@ Downloads e atualizações dos apps GoZAP. Todas as versões ficam em [Releases]
 
 O GoChat está em **beta** (versões abaixo de 1.0.0). Para usar é preciso ter conta no painel GoZAP.
 
+### Linux e macOS por um comando
+
+Instalar ou atualizar (rode o mesmo comando para atualizar):
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/GoZapDev/release/HEAD/install.sh | sh
+```
+
+Remover o app, os dados locais e o login guardado (saia da conta no app antes, para desconectar o aparelho):
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/GoZapDev/release/HEAD/install.sh | sh -s -- uninstall
+```
+
+No Linux é preciso glibc 2.38 ou mais nova (Ubuntu 24.04, Debian 13, Fedora 39) e um ambiente gráfico com GTK 3 e WebKitGTK 4.1.
+
 ### iPhone e iPad (iOS 15 ou mais novo), pelo eSign
 
 A loja GoZAP é uma **fonte de apps** do eSign. Adicione uma vez:
