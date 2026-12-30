@@ -99,8 +99,8 @@ A=/Applications
 [ -w "$A" ] 2>/dev/null || A=$HOME/Applications
 ok "mac: instala" 'run v1 && [ -d "$A/GoChat.app/Contents" ]'
 ok "mac: desmonta o dmg" 'grep -q detach "$w/hdi"'
-mkdir -p "$HOME/Library/Containers/dev.gozap.gochat" "$HOME/Library/Application Support/dev.gozap.gochat" "$HOME/Library/Caches/outro"
-ok "mac: desinstala" 'run v1 uninstall && [ ! -e "$A/GoChat.app" ] && [ ! -e "$HOME/Library/Containers/dev.gozap.gochat" ] && [ ! -e "$HOME/Library/Application Support/dev.gozap.gochat" ] && [ -d "$HOME/Library/Caches/outro" ]'
+mkdir -p "$HOME/Library/Containers/dev.gozap.gochat" "$HOME/Library/Application Scripts/dev.gozap.gochat" "$HOME/Library/Application Support/dev.gozap.gochat" "$HOME/Library/Caches/outro"
+ok "mac: desinstala" 'run v1 uninstall && [ ! -e "$A/GoChat.app" ] && [ ! -e "$HOME/Library/Containers/dev.gozap.gochat" ] && [ ! -e "$HOME/Library/Application Scripts/dev.gozap.gochat" ] && [ ! -e "$HOME/Library/Application Support/dev.gozap.gochat" ] && [ -d "$HOME/Library/Caches/outro" ]'
 ok "mac: apaga só as chaves do GoChat" '[ "$(sed -n "s/^delete-.*-a //p" "$w/sec" | tr "\n" " ")" = "gochat.accounts gochat.panel gochat.lock " ]'
   # dmg que não desmonta e temporário que não sai: a versão anterior tem de voltar.
   mkdir "$w/busy"

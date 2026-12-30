@@ -159,7 +159,7 @@ mac_uninstall() {
   lib=$HOME/Library
   left=
   for path in /Applications/GoChat.app "$HOME/Applications/GoChat.app" \
-    "$lib/Containers/$ID" "$lib/Application Support/$ID" "$lib/Caches/$ID" "$lib/HTTPStorages/$ID" \
+    "$lib/Application Scripts/$ID" "$lib/Containers/$ID" "$lib/Application Support/$ID" "$lib/Caches/$ID" "$lib/HTTPStorages/$ID" \
     "$lib/WebKit/$ID" "$lib/Preferences/$ID.plist" "$lib/Saved Application State/$ID.savedState"; do
     rm -rf "$path" 2>/dev/null || left="$left
   $path"
